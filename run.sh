@@ -22,7 +22,14 @@ run_test() {
         return 1
     fi
 
+    local start_time end_time elapsed_ns
+    start_time=$(date +%s%N)
     python3 "$CODE_PATH" < "$input_path" > "$tmp_output_path"
+    end_time=$(date +%s%N)
+    elapsed_ns=$((end_time - start_time))
+    printf 'Execution time: %d.%03d seconds\n' \
+        "$((elapsed_ns / 1000000000))" \
+        "$(((elapsed_ns % 1000000000) / 1000000))"
     
     if [[ -f "$expected_path" ]]; then
         if diff "$tmp_output_path" "$expected_path" > /dev/null; then
