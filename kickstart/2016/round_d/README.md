@@ -1,8 +1,15 @@
-https://github.com/google/coding-competitions-archive/tree/main/kickstart/2016/round_d
+Archive:
+- https://github.com/google/coding-competitions-archive/tree/main/kickstart/2016/round_d
+- https://zibada.guru/gcj/ks2016d/problems/
 
-https://zibada.guru/gcj/ks2016d/
+Standings:
+- https://zibada.guru/gcj/ks2016d/
 
-https://zibada.guru/gcj/ks2016d/problems/
+Problems:
+- [ ] A. Vote
+- [ ] B. Sitting
+- [ ] C. Codejamon Cipher
+- [ ] D. Stretch Rope
 
 Discussion:
-* https://codeforces.com/blog/entry/47796
+- https://codeforces.com/blog/entry/47796
